@@ -1,5 +1,10 @@
 # Research claim ledger
 
+> This is a chronological development ledger. Earlier entries record
+> provisional observations made before later harness fixes and should not be
+> read as the final benchmark. The corrected current summary is in
+> `RESULTS.md` and `research/results/remote_model_matrix_corrected_20261201.md`.
+
 Updated 2026-11-30.
 
 ## Established
