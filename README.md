@@ -39,4 +39,8 @@ the evidence and claim boundaries.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+The PocketForge source code is released under the MIT License. See
+[LICENSE](LICENSE). Ollama, Qwen model weights, and any other third-party
+software or model assets have their own licenses and are not relicensed by
+this repository; review those licenses before redistribution or commercial
+use.
