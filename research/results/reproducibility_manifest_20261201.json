@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "bundle": {
+    "path": "research_remote_bundle.zip",
+    "sha256": null,
+    "hash_note": "Compute SHA-256 of the distributed ZIP after packaging; the ZIP cannot embed its own final hash."
+  },
+  "local_verification": {
+    "command": "python -m pytest research/ecs -q --basetemp=.pytest-temp-restart",
+    "passed": 61,
+    "warnings": ["workspace pytest cache permission warning"]
+  },
+  "controller_artifacts": [
+    "research/ecs/context_envelope.py",
+    "research/ecs/recovery.py",
+    "research/ecs/verifier_repair.py",
+    "research/ecs/safe_coding_session.py",
+    "research/ecs/policy_matrix_eval.py",
+    "research/ecs/margin_calibration.py"
+  ],
+  "evidence_boundary": {
+    "remote_validation_pending": true,
+    "world_first_claim_verified": false,
+    "current_best_claim": "A reproducible host-aware coding controller that separates safe admission, fallback, patch validity, and semantic repair outcomes on constrained local hardware."
+  }
+}
