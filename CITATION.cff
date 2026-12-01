@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "PocketForge: Evidence-Gated Coding Inference on Memory-Constrained Hosts"
+message: "If you use this work, please cite the PocketForge research prototype."
+type: software
+authors:
+  - family-names: "Pati"
+    given-names: "Piyush"
+    affiliation: "Independent researcher"
+version: "0.1.0"
+date-released: 2026-12-01
+abstract: >-
+  A host-aware controller for local coding models that learns per-model and
+  per-context memory floors, performs proactive context fallback, gates repair
+  calls under memory pressure, and detects semantic repair stagnation.
+keywords:
+  - local language models
+  - code generation
+  - resource-aware inference
+  - program repair
+  - memory admission control
